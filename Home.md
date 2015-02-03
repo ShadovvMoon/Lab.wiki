@@ -27,7 +27,7 @@ An initial validation is performed on an experiment specification when it is sub
  
 Callback is a function that should be called when an action is finished or an error occurred. The callback arguments depend on the action mode (execute or validate) and whether an error occurred. The table below shows the arguments for each situation.
 
-|--------|-------|-----------|
+
 |Scenario|Example|Description|
 |--------|-------|-----------|
 |error|callback({success:false, info:"error message");||
