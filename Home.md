@@ -29,6 +29,7 @@ Callback is a function that should be called when an action is finished or an er
 
 |--------|-------|-----------|
 |Scenario|Example|Description|
+|--------|-------|-----------|
 |error|callback({success:false, info:"error message");||
 |validate|callback({success:true, time: 1});|time is a floating point number that represents the estimated action execution time.|
 |execute|callback({success:true}, results);|results is a javascript object that contains the action results. If an action does not return anything (for example, moving a motor) then this can be undefined.|
